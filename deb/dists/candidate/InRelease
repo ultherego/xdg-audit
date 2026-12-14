@@ -5,7 +5,7 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64 all
 Codename: candidate
 Components: main
-Date: Mon, 07 Dec 2026 06:37:06 +0000
+Date: Mon, 14 Dec 2026 06:43:05 +0000
 Description: Signed xdg-audit packages
 Label: xdg-audit
 Origin: xdg-audit
@@ -40,15 +40,15 @@ SHA512:
  aa3f5fc2d09ae6f0a755d5a53bfb26a1be48360fa9ec6b2fbf0c783398f9aac0eeb8f447aaba1a17c529ffa3e11a1c66d7c108084766797417747ac194bf7ab2              700 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEiKg4TmLMuX60FD0cTo44Rb6sDU0FAmsWVBIACgkQTo44Rb6s
-DU3mwgv6A3JIXs1CmUMwzREkUqGQI07CP0EmByU1Mv9h45rZb7ex6eZt8RAKthlB
-zyY9FV+QLA6fT1d4yMOqQHq5pQm/3ENWtAx7Dlcl7MMFLEc0ZHU6Y3Wa85GIbh7n
-+rOaVe+YAYuMUMF00bVN3fv0dD+W8ujg2ltoLh/ygJvPb8oQ3sWshG5Ws21VwQ+x
-dJ/SMdxK6q4OzbgwpuMAYtf87AMv1SpaXb/DvQ11hjSRRudPgJ+db9zWvkjVcnZS
-hPFDTTqE4b6EOj9NYk85jRqStLetGrZESrp8A65fNUhNtVs587mxZwA5qZU0+eur
-HA0dVurBnsaershcUsfZmZS2++jSiT3jBAvrmHidIdv32lr3S4nWUAzqJpLoBebL
-SDv7fvP8XeYyMhow60SULRg5PR+wKOYO4OifdkH10Q1rlpG1GMvFLLeHeXhl/OUx
-vM8kWIUbrmroI3exOOf2IYkooRG4a+EMlkpUWDW2A6J0KDiSMrD9hgPvAC6LnNbE
-CmfNnc3N
-=IJtm
+iQGzBAEBCAAdFiEEiKg4TmLMuX60FD0cTo44Rb6sDU0FAmsfj/kACgkQTo44Rb6s
+DU2VYAv9EMHXaxwOQAuqacZre0K7EjiXJif0O2V9aQn+9b0mN/lLWLHcHXjld/qW
+KPpNoytZlPC1sJN+abtqIg8TkUgdMNyON7AiwBnYgupGnKGTFTOitxLD6usXBN3+
+9ckv9YblDlLI+nx6O38dJyvA/5OWqMwOzfnFexncKtQWyJpEpOpOJT8bx8KeLUOn
+JKy1lBGY5boUOsd3SlZ1/XdR0xQ8MYYAMYkd1Ng+UtDgNiQCzrFtcS6ql4jIUhmM
+AgurBBd0ew5UvDv0TXxUFJzMZxLW6XoMQP/TL4+Ld/iP4Da+pq0ZRwMSJPhu+FhZ
+axpNAHaXBnzmJrSHSIZckG8hGHUtbv0f3oq9TZa9r5YOKF08jFgsHv/BADBkuCGI
+Fokyf+LdQWXMIK6M2s7lq5UC04hrUWQ8HMtpe1Fls2XIKyYoaKjkJjWVITFsWtwx
+FJ8/BhDcJ+dJ8tHqEqJnCR8HNcUh5FU3+kCu9hhaFE5N8vuaPcsK74uGrNpz0UDI
+zvFFkyc3
+=hZHH
 -----END PGP SIGNATURE-----
